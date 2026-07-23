@@ -1,0 +1,16 @@
+{
+  "codename": "chineseScreen4",
+  "ttf_path": "/assets/simhei.ttf",
+  "bin_path": "/assets\\ui_font_chineseScreen4.bin",
+  "c_path": "/assets\\ui_font_chineseScreen4.c",
+  "cfg_path": "/assets\\ui_font_chineseScreen4.fcfg",
+  "size": 24,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "夜间模式白天主题时间进制辅助驾驶开关当前版本系统检查更新恢复出厂设置返回日小",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

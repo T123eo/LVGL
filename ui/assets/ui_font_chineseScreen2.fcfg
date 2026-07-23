@@ -1,0 +1,16 @@
+{
+  "codename": "chineseScreen2",
+  "ttf_path": "/assets/simhei.ttf",
+  "bin_path": "/assets\\ui_font_chineseScreen2.bin",
+  "c_path": "/assets\\ui_font_chineseScreen2.c",
+  "cfg_path": "/assets\\ui_font_chineseScreen2.fcfg",
+  "size": 24,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "换页加速减速挂档时间温度室外瞬时油耗续航里程远光灯近雾手刹未拉已安全带未系上车门打开关闭",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

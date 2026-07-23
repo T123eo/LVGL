@@ -1,0 +1,87 @@
+demo
+
+# Prerequisites
+*.d
+
+# Object files
+*.o
+*.ko
+*.obj
+*.elf
+/build/
+/bin/
+
+# Linker output
+*.ilk
+*.map
+*.exp
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.lib
+*.a
+*.la
+*.lo
+
+# Shared objects (inc. Windows DLLs)
+*.dll
+*.so
+*.so.*
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Kernel Module Compile Results
+*.mod*
+*.cmd
+.tmp_versions/
+modules.order
+Module.symvers
+Mkfile.old
+dkms.conf
+/Debug/
+# ===== LVGL project =====
+
+# CMake build
+cmake-build-*/
+build/
+
+# Executable files
+main
+*.out
+
+# VSCode
+.vscode/
+
+# CLion
+.idea/
+
+# Linux temporary files
+*~
+*.swp
+
+# FreeType temporary library
+freetype_tmp/
+
+# Generated cache
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Runtime files
+*.log

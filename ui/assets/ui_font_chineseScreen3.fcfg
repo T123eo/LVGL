@@ -1,0 +1,16 @@
+{
+  "codename": "chineseScreen3",
+  "ttf_path": "/assets/simhei.ttf",
+  "bin_path": "/assets\\ui_font_chineseScreen3.bin",
+  "c_path": "/assets\\ui_font_chineseScreen3.c",
+  "cfg_path": "/assets\\ui_font_chineseScreen3.fcfg",
+  "size": 24,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "胎压监测水温监控能源信息里程统计清零空表油箱剩余油量当前下一页体积加油容积消耗升温",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}

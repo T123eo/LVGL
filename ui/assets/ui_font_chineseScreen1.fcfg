@@ -1,0 +1,16 @@
+{
+  "codename": "chineseScreen1",
+  "ttf_path": "/assets/simhei.ttf",
+  "bin_path": "/assets\\ui_font_chineseScreen1.bin",
+  "c_path": "/assets\\ui_font_chineseScreen1.c",
+  "cfg_path": "/assets\\ui_font_chineseScreen1.fcfg",
+  "size": 24,
+  "bpp": 4,
+  "letters": 0,
+  "ranges": [
+    "0x20-0x7f"
+  ],
+  "symbols": "剩余距离预计时间下一方向直行左转右转掉头",
+  "customparams": "--no-compress --no-prefilter",
+  "uploaded": false
+}
